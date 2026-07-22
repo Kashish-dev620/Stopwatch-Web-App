@@ -1,0 +1,115 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial,  sans-serif;
+}
+body{
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.container{
+     width: 600px;
+     text-align: center;
+    background-color:#fff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2)
+}
+h1{
+    margin-bottom: 30px;
+    font-size: 40px;
+}
+.timer{
+    display: grid;
+    grid-template-columns:1fr auto 1fr auto 1fr auto 1fr;
+    gap: 10px;
+    align-items: center;
+    border-radius: 10px;
+}
+.time-box{
+     background: #f5f5f5;
+    padding: 20px;
+    border-radius: 10px;
+}
+.time-box h2{
+    font-size: 42px;
+}
+#Start{
+    background-color:green;
+    color: white;
+}
+#Pause{
+    background-color:orangered;
+    color: white;
+}
+#Reset{
+    background-color:red;
+    color: white;
+}
+#Lap{
+    background-color:purple;
+    color: white;
+}
+
+.time-box p{
+margin-top: 8px;
+color:rgb(37, 35, 35);
+}
+#milli{
+    color: blue;
+}
+.buttons{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top:20px;
+}
+.colon{
+    font-size: 40px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    margin-top: -15px;
+}
+button{
+    padding: 12px 25px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+    border-radius: 8px;
+}
+
+button:hover{
+    transform: scale(1.05);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+    .lap-list{
+        text-align: left;
+        margin-top: 30px;
+    }
+    .lap-list h2{
+        margin-bottom: 10px;
+    }
+    .lap-list ul{
+
+        list-style: none;
+    }
+
+    .lap-list li {
+        padding: 10px;
+        border-bottom: 1px solid #ddd;
+    }
+
+
+
+
+
+
+
+
+

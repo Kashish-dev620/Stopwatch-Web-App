@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stop-Watch</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+<div class="container">
+    <h1><i class="fa-solid fa-clock"></i> STOPWATCH</h1>
+    <!-- Timer -->
+     <div class="timer">
+        <div class="time-box">
+            <h2 id="hours">00</h2>
+            <p>Hours</p>
+        </div>
+        <span class="colon">:</span>
+
+        <div class="time-box">
+            <h2 id="minutes">00</h2>
+            <p>Minutes</p>
+        </div>
+         <span class="colon">:</span>
+
+        <div class="time-box">
+            <h2 id="seconds">00</h2>
+            <p>Seconds</p>
+        </div>
+         <span class="colon">:</span>
+
+       
+        <div class="time-box">
+            <h2 id="milli">000</h2>
+            <p>Milliseconds</p>
+        </div>
+     </div>
+     <!-- Buttons -->
+      <div class="buttons">
+        <button id="Start">
+           <i class="fa-solid fa-play"></i> Start</button>
+        <button id="Pause">
+            <i class="fa-solid fa-pause"></i> Pause</button>
+        <button id="Reset">
+            <i class="fa-solid fa-rotate-right"></i> Reset</button>
+        <button id="Lap">
+            <i class="fa-solid fa-flag"></i> Lap</button>
+      </div>
+      <!-- Lap List -->
+       <div class="lap-list">
+        <h2>Lap Times</h2>
+        <ul id="laplist"> </ul>
+       </div>
+</div>
+<script src="script.js"></script>  
+</body>
+</html>
